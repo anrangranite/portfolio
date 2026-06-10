@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>张帅 · AI Agent 作品集</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0a0f;color:#e0d8f0;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;min-height:100vh}
+.hero{text-align:center;padding:80px 20px 40px;background:linear-gradient(180deg,#120828 0%,#0a0a0f 100%)}
+.hero h1{font-size:2.8rem;background:linear-gradient(135deg,#c4a0ff,#7c5cf0);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:12px}
+.hero p{color:#8b7aaa;font-size:1.1rem;max-width:600px;margin:0 auto;line-height:1.8}
+.hero .tags{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.tag{background:rgba(124,92,240,0.15);border:1px solid rgba(124,92,240,0.3);padding:6px 16px;border-radius:20px;font-size:.85rem;color:#c4a0ff}
+.grid{max-width:1100px;margin:0 auto;padding:20px;display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px}
+.card{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.06);border-radius:16px;padding:28px;transition:all .3s;cursor:pointer}
+.card:hover{border-color:rgba(124,92,240,0.4);transform:translateY(-4px);box-shadow:0 12px 40px rgba(124,92,240,0.15)}
+.card .icon{font-size:2.5rem;margin-bottom:16px}
+.card h3{font-size:1.2rem;margin-bottom:8px;color:#f0e8ff}
+.card p{color:#8b7aaa;font-size:.9rem;line-height:1.7;margin-bottom:12px}
+.card .tech{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.tech span{background:rgba(124,92,240,0.1);padding:3px 10px;border-radius:12px;font-size:.75rem;color:#b494ff}
+.card .link{margin-top:16px;display:inline-block;color:#7c5cf0;font-size:.85rem;text-decoration:none;border-bottom:1px dashed rgba(124,92,240,0.4)}
+.card .link:hover{border-color:#7c5cf0}
+.footer{text-align:center;padding:60px 20px;color:#5a4a7a;font-size:.85rem}
+.footer a{color:#7c5cf0;text-decoration:none}
+.profile{display:flex;align-items:center;gap:16px;justify-content:center;margin:30px 0 0}
+.profile img{width:60px;height:60px;border-radius:50%;border:2px solid rgba(124,92,240,0.3)}
+.profile .name{font-size:1rem;color:#e0d8f0;font-weight:600}
+.profile .title{font-size:.8rem;color:#8b7aaa}
+</style>
+</head>
+<body>
+<div class="hero">
+  <h1>🧠 AI Agent 作品集</h1>
+  <p>专注 AI Agent 开发与 Prompt 架构设计。<br>覆盖文旅财税、美妆营销、内容创作、视频处理等领域。</p>
+  <div class="tags">
+    <span class="tag">Prompt Engineering</span>
+    <span class="tag">Agent 开发</span>
+    <span class="tag">RAG 知识库</span>
+    <span class="tag">Coze / LangGraph</span>
+    <span class="tag">DeepSeek</span>
+  </div>
+  <div class="profile">
+    <div style="width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,#7c5cf0,#c4a0ff);display:flex;align-items:center;justify-content:center;font-size:1.8rem">👤</div>
+    <div>
+      <div class="name">张帅</div>
+      <div class="title">AI Agent 开发者 · Prompt 架构师</div>
+    </div>
+  </div>
+</div>
+
+<div class="grid">
+
+  <div class="card" onclick="window.open('https://www.coze.cn/store/agent/7644818280662122496?bot_id=true')">
+    <div class="icon">💄</div>
+    <h3>美妆KOL智能匹配 Agent</h3>
+    <p>Coze搭建，17维度KOL数据库，多维打分匹配算法。输入品牌需求秒级输出推荐KOL清单，支持CSV导出。</p>
+    <div class="tech"><span>Coze</span><span>RAG</span><span>多维打分</span><span>知识库</span></div>
+    <span class="link">→ 在线体验</span>
+  </div>
+
+  <div class="card" onclick="window.open('https://anrangranite.github.io/video-script/')">
+    <div class="icon">🎬</div>
+    <h3>视频剧本提取 Agent</h3>
+    <p>上传视频自动OCR画面字幕+百度语音识别+DeepSeek剧情分析。B站链接秒出CC字幕。全浏览器端，无需服务器。</p>
+    <div class="tech"><span>Whisper</span><span>百度OCR</span><span>百度ASR</span><span>GitHub Pages</span></div>
+    <span class="link">→ 在线使用</span>
+  </div>
+
+  <div class="card" onclick="window.open('https://github.com/anrangranite')">
+    <div class="icon">📚</div>
+    <h3>图书带货文案生成器</h3>
+    <p>DeepSeek驱动，长文案深度种草/短文案多角度供选。结构化Prompt（四要素+五禁令）。双击即用HTML文件。</p>
+    <div class="tech"><span>DeepSeek</span><span>Prompt工程</span><span>HTML/JS</span></div>
+    <span class="link">→ GitHub</span>
+  </div>
+
+  <div class="card">
+    <div class="icon">🏯</div>
+    <h3>蜀境文旅财报智析大师</h3>
+    <p>四川文旅企业财务-税务-稽查实景模拟教学。3角色×4场景×3阶段，10家真实企业数据。AI追问式教学。</p>
+    <div class="tech"><span>Coze</span><span>Prompt架构</span><span>知识库</span><span>财务教学</span></div>
+  </div>
+
+  <div class="card">
+    <div class="icon">🎴</div>
+    <h3>Vibe Coding 交互卡牌</h3>
+    <p>全屏粒子特效+3D翻转卡牌。Gemini风格鼠标引力交互。纯CSS+JS实现，零依赖。</p>
+    <div class="tech"><span>CSS 3D</span><span>Canvas</span><span>Particle.js</span></div>
+  </div>
+
+  <div class="card">
+    <div class="icon">🎯</div>
+    <h3>深度学习模型训练</h3>
+    <p>CNN/U-Net/YOLO/GMM-HMM。MNIST分类、道路分割、目标检测、语音识别。完整训练+评估+报告。</p>
+    <div class="tech"><span>PyTorch</span><span>CNN</span><span>U-Net</span><span>YOLO</span></div>
+  </div>
+
+</div>
+
+<div class="footer">
+  📧 zs3325922631@qq.com &nbsp;|&nbsp; 📱 18514663942<br>
+  <br>
+  © 2026 张帅 · Built with Claude Code
+</div>
+</body>
+</html>
